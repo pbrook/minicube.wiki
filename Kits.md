@@ -3,14 +3,15 @@ List of people interested in minicube kits:
 - Ruth
 - Martyn
 - Matt
+- Taimur?
 
-## Kit contents
+# Kit Contents
 
 - 1x Driver PCB
 - 1x Intrface PCB
 - 1x FRDM-K64F dev kit
 - 12x TLC5941PWP (HTSSOP-48)
-- 12x 2k2 0805 Resistor
+- 20x 2k2 0805 Resistor
 - 12x 100nF 0805 Capacitor
 - 1x pin header
 - 1x Pin sicket
@@ -21,9 +22,80 @@ List of people interested in minicube kits:
 - 2x Small Schottky Diode (SR104/SR150)
 - 1x Large Schottky Diode (1N5822)
 - 8x NX2301P Transistor (SOT-23)
+- 1x DIP-16 socket
+- 1x 74HC138 (or 74HCT138)
+- 4x M3x12+6 Nylon Standoff
+- 4x M3x6 Nylon Machine Screw
 - 50m 30SWG (0.315mm) Tinned Copper Wire
 - 1m 0.3mm Enamel Copper Wire
 - 512x 5050 RGB LED
 - 512x acrylic bead
+- 1x MDF template (outline + 8 slats + 2 squares)
 
-## Instructions
+# Additional Tools and Materials
+
+In addition to the above you will need the following:
+
+- A good fine tip soldering iron
+
+# Instructions
+
+## Testing
+
+Testing during construction is a tedious and time consuming process.  However any mistakes (e.g. dead LED or bad solder joint) are extremely hard to rectify if not caught early in the build.  I strongly recommend that full tests are performed at each stage of the build.
+
+## Interface board
+
+Solder transistors first and pin headers/sockets last. Pin sockets and all components go on top side of board, pin headers on underside.
+
+The large diode may require a bit more heat than the other componnets to solder properly (the thick legs act as heatsinks), especially if using a very fine iron.
+
+### Testing
+
+Check all 8 of the anode drivers function correctly. This can be done with either a voltmeter or led+limiting resistor to ground.
+
+## Driver Board
+
+Solder driver chips first, then R+C, pin headers last.  Driver chips go on the top of the board, pin headxer on the underside.
+
+The driver chips are quite fine pitch and have an exposed thermal pad on the bottom that needs to be soldered to the board. This makes them quite tricky to hand solder.  I found the best method was to put a small amount of solder paste on the central ground pad and in one corner. Position the chip in place and use a hot air rework gun to fix the chip to the board. Once the chip is fixed in place drag solder the rest of the legs with an iron. If a chip is in the wrong position then use the hot air rework to remove and start again. Attempting to bend pins into place is liable to break both the chip and the board pads/traces.
+
+### Testing
+
+It is very easy to bridge adjacent pins or fail to solder a pin. Inpect carefully with magnifier/microscope. Check all 192 cathod drivers are functioning correctly and independently. Cathode drivers can be tested with an LED connected to +5v *without* a limiting resistor (any standard LED will do). Note that adjacent driver pins do not map to adjacent led contacts.
+
+## Matrix
+
+The led matrix is constructed in 8x8 pannels, which are then assembled onto the driver board to form the final cube.
+
+All LEDs should be individually tested before assembly. The anode pins are indicated by the marked corner. I reccommend a 22k limiting resistor off a 5v supply for this.
+
+### Panel Construction
+
+Place MDF teplate on a flat surface with the led holes at the top of the slats (firthest away from you).
+
+Place LEDs in template with anode contacts up and lens facing away from you.
+
+Apply small quantity of solder flux to each contact.
+
+Cut 8 lengths of straight wire approx 150mm long
+
+Solder 1 wire accross each row of LEDs. All 3 anode contacts of each LED shoud be soldered to the same horizontal wire.  One end of the wire should be flush with the LED, the other left long for testing later. I found it easiest to run the wire along the side body of the LED touching the top of the contact rather than trying to ballance it on the contacts.
+
+Carefully flip the whole assembly over without letting anything fall out or move.  It may be necessary to push/wiggle the slats slightly so that they lie flat. Try to avoid twisting the LEDs when doing this. Once the cathode wires are soldered it is hard to adjust the angle of the LEDs.
+
+Cut 24 lengths of straight wire approx 150mm long
+
+Tin all the led cathode contacts - a small amount of solder flux may make this easier.
+
+Solder the vertical cathode wires. Each wire should be soldered to a single contact on 8 LEDs.  The top end of the wire should be flush with the LED, the bottom end left long.  I fund it easiest to solder the middle wire of each LED directly on top of the contact, and the two outer wires down the side of the contacts.
+
+Do a full test of the panel before removing from the template.  Fixing bad joints or replacing dead LEDs is is much easier while the template is still in place.  Attach a 22k limiting resistor froma 5v supply to one of the anode wires (Croc clips are handy here).  Then touch ground to each of the 24 anode wires in turn and check that the correct LED lights.  Note that if e.g. red and green are bridged then the red led will light when either cathode is touched.
+
+Repeat this test process for each of the other 7 anodes.
+
+Once the panel is tested the template can be removed.  Remove the outer piece first, then swing out each of the slats.
+
+Hold the panel vertically against an MDF square.  Place a drop of superglue on the LED lens, then place an acrylic bead on top.  The bead should be oriented with the hole vertical.  A Chemical reaction between the acrylic and the glue means that the glue will remain liquid for at least a couple of minutes when placed on the led, but will set very quickly (5-10 seconds) once the bead has been placed.  This means you can place superglue on a whole row of LEDs then add the beads instead of having to do each one individually.
+
+I used a pair of blunt nose tweezers to place the beads.  Care should be taken to avoid getting glue on the tweezers, and if this does happen then it should be cleaned off before picking up the next bead.  IN addition to making the tweezers sticky, stray glue will ruin the frosted finish on the beads.
