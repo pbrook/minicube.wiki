@@ -37,8 +37,16 @@ List of people interested in minicube kits:
 In addition to the above you will need the following:
 
 - A good fine tip soldering iron
+- Hot air rework gun
+- Solder
+- Solder paste
+- Solder flux
 
 # Instructions
+
+## Construction time
+
+The driver board tool a couple of hours to solder and debug.  The 8 panels took 2.5-3 hours each.  Final assembly took a few hours.
 
 ## Testing
 
@@ -98,4 +106,18 @@ Once the panel is tested the template can be removed.  Remove the outer piece fi
 
 Hold the panel vertically against an MDF square.  Place a drop of superglue on the LED lens, then place an acrylic bead on top.  The bead should be oriented with the hole vertical.  A Chemical reaction between the acrylic and the glue means that the glue will remain liquid for at least a couple of minutes when placed on the led, but will set very quickly (5-10 seconds) once the bead has been placed.  This means you can place superglue on a whole row of LEDs then add the beads instead of having to do each one individually.
 
-I used a pair of blunt nose tweezers to place the beads.  Care should be taken to avoid getting glue on the tweezers, and if this does happen then it should be cleaned off before picking up the next bead.  IN addition to making the tweezers sticky, stray glue will ruin the frosted finish on the beads.
+I used a pair of blunt nose tweezers to place the beads.  Care should be taken to avoid getting glue on the tweezers, and if this does happen then it should be cleaned off before picking up the next bead.  In addition to making the tweezers sticky, stray glue will ruin the frosted finish on the beads.
+
+### Matrix assembly
+
+Before mounting each panel use a straight edge to create a  sharp 90° bend 10-15mm from end of the cathode wires. This allows the wires to be located in the holes one at a time with the panel parallel to the board, then the whole panel rotated to vertical once all the wires are in place.
+
+Note that the panels are mounted with alternating orientation.  You may need to bend the bottom section of wire at a slight angle to get even spacing between panels.
+
+After soldering each panel to the driver board it is important to do annother full test of every LED before starting the next panel.  This si tha last opportunity to correct any flaws in the LED connections. Once the panel is tested the excess anode wire can be removed.
+
+Once all panels have been attached, cut 16 straiht lengths of wire approx 120mm long.  Each wire runs horizontally through all the panels just inside the outer LED.  This provides both physical and electrical connection between the panels.  A template slat can be used to ensure correct spacing. After soldering trim the excess wire.
+
+Finally solder a length of enamel wire from the anode connectors on the interface board (P7-P14) to the anode mesh planes. P7 is the lowest/nearest plane and P14 is the top anode.
+
+You cube should now be complete.
