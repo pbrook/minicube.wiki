@@ -3,6 +3,7 @@ List of people interested in minicube kits:
 - Ruth
 - Martyn
 - Matt
+- Molly
 - Taimur?
 
 # Kit Contents
