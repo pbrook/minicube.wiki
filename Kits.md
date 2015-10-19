@@ -4,6 +4,7 @@ List of people interested in minicube kits:
 - Martyn
 - Matt
 - Molly
+- Alex
 - Taimur?
 
 # Kit Contents
