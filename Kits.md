@@ -5,7 +5,7 @@ List of people interested in minicube kits:
 - Matt *2
 - Molly
 - Alex
-- Fligg
+- (*) Fligg
 - Taimur?
 
 # Kit Contents
