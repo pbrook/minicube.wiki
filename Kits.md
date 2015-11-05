@@ -16,8 +16,8 @@ List of people interested in minicube kits:
 - 12x TLC5941PWP (HTSSOP-48)
 - 20x 2k2 0805 Resistor
 - 12x 100nF 0805 Capacitor
-- 1x pin header
-- 1x Pin sicket
+- 1x Pin header
+- 1x Pin socket
 - 1x 22k Resistor
 - 3x 10k Resistor
 - 1x 100nF Ceramic Capacitor
